@@ -1,4 +1,3 @@
-
 import styles from '@components/card/card.module.scss';
 
 export const API_URL = `${import.meta.env.VITE_API_ORIGIN}`;
