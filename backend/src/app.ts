@@ -37,11 +37,11 @@ app.use('/order', orderRouter);
 // 404 для несуществующих маршрутов
 app.use(notFound);
 
-// Ошибки celebrate (валидация до контроллера)
-app.use(errors());
-
 // Логгер ошибок — после роутов, но до обработчика ошибок
 app.use(errorLogger);
+
+// Ошибки celebrate (валидация до контроллера)
+app.use(errors());
 
 // Централизованная обработка ошибок
 app.use(errorHandler);
